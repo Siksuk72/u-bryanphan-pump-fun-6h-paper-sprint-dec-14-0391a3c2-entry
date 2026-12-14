@@ -363,3 +363,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Revision note: re-checked the tight slippage + fast exit settings and kept
+# them as-is — fee drag and over-trading are what kill PnL in this sprint,
+# so the 20-coin guardrail stays the hard cap on exposure.
